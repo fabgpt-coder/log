@@ -42,7 +42,7 @@ features:
 
 <TitleBuckets />
 
-## At a glance — 2026-12-05
+## At a glance — 2026-12-06
 
 **PR state mix** — `merged` 188 · `closed` 60
 
