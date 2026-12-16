@@ -244,9 +244,9 @@
     },
     "pulse": {
       "last_pr_at": "2026-09-09T15:04:44+00:00",
-      "last_pr_age_s": 8416956,
+      "last_pr_age_s": 8470345,
       "last_merge_at": "2026-08-28T13:23:00+00:00",
-      "last_merge_age_s": 9459860,
+      "last_merge_age_s": 9513249,
       "open_count": 0,
       "stale_count": 0,
       "stale_threshold_days": 7
